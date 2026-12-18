@@ -1,6 +1,6 @@
 // Bump this whenever the shell/update behavior changes. The versioned name
 // guarantees old iOS home-screen workers are retired during activation.
-const CACHE_NAME = 'quickie-shell-20261217-v6';
+const CACHE_NAME = 'quickie-shell-media-instant-v7';
 const APP_SHELL = [
   '/',
   '/offline.html',
